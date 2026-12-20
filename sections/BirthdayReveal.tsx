@@ -151,7 +151,7 @@ export default function BirthdayReveal() {
         <h2 className="birthday-title mt-6 font-[family-name:var(--font-cormorant)] text-5xl font-medium md:text-8xl">
           Happy Birthday,
           <span className="mt-2 block italic text-[#C6A46A]">
-            Kritisha.
+            DD.
           </span>
         </h2>
 
